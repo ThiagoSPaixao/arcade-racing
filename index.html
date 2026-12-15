@@ -35,10 +35,11 @@ main[data-screen="welcome"] header,main[data-screen="welcome"] #foot,main[data-s
 #game[data-screen="finish-result"] #start{font-size:clamp(9px,1.4vw,14px);padding:8px 12px;letter-spacing:0}#game[data-screen="finish-result"] #backGarage{font-size:clamp(8px,1.2vw,11px);padding:6px 9px}
 @media(orientation:portrait) and (max-width:650px){#game[data-screen="finish-result"],#game[data-screen="finishcam"]{aspect-ratio:4/5;max-height:calc(100dvh - 75px)}#game[data-screen="finish-result"] #c,#game[data-screen="finishcam"] #c{object-fit:contain;background:#101929}#game[data-screen="finish-result"] #overlay{align-items:flex-end;justify-content:center;background:linear-gradient(0deg,#07101bf5 0%,#07101bdc 32%,transparent 72%)}#game[data-screen="finish-result"] .panel{width:100%;padding:8px 12px}#game[data-screen="finish-result"] #message{gap:3px}#game[data-screen="finish-result"] .finish-place{font-size:38px}}
 @media(orientation:landscape) and (max-height:320px){#game[data-screen="finish-result"] .panel{padding:5px 8px}#game[data-screen="finish-result"] h1{margin:3px 0}#game[data-screen="finish-result"] #message{gap:2px;margin-bottom:5px}}
-</style></head><body><main data-screen="welcome"><header><b>ARCADE <span style="color:#ffca54">RACING</span></b><small>PROTÓTIPO 01 · v0.9.0</small></header><div id="game" class="garage-open" data-screen="welcome"><canvas id="c" width="960" height="540" aria-label="Corrida arcade pseudo-3D"></canvas><audio id="raceMusic" preload="none" loop playsinline></audio><button id="pause" aria-label="Pausar">Ⅱ</button><button id="sound" type="button" aria-label="Desativar som" aria-pressed="true">SOM: ON</button><div id="touch"><div class="group"><button class="touchbtn" data-key="left" aria-label="Esquerda">◀</button><button class="touchbtn" data-key="right" aria-label="Direita">▶</button></div><div class="group"><button class="touchbtn action" data-key="nitro" id="nitro">NITRO</button><button class="touchbtn action" data-key="brake">FREIO</button><button class="touchbtn action" data-key="gas">ACEL.</button></div></div><div id="overlay"><section id="welcomeScreen" class="home-screen" aria-label="Abertura"><h1 class="game-logo">ARCADE <span>RACING</span></h1><button id="enterGame" type="button" class="menu-primary">ENTRAR</button></section><section id="mainScreen" class="home-screen" aria-label="Menu principal" hidden><div class="main-menu-buttons"><button id="raceMenu" type="button" class="menu-primary">CORRIDA</button><button id="garageMenu" type="button" class="menu-primary secondary-menu">GARAGEM</button></div></section><div id="detailPanel" class="panel" hidden><div class="tag">ARCADE RACING</div><h1 id="heading">SUA <span>GARAGEM</span></h1><p id="message">Escolha seu carro e cenário · 2 voltas</p><div id="garage"><div class="showroom"><canvas id="carPreview" width="480" height="210" aria-label="Prévia do veículo"></canvas><div class="model-select"><button id="prevCar" type="button" aria-label="Modelo anterior">‹</button><div><strong id="modelName"></strong><small id="modelDesc"></small></div><button id="nextCar" type="button" aria-label="Próximo modelo">›</button></div></div><div class="options"><div class="paint-label">PINTURA <span id="colorName"></span></div><div id="swatches" role="group" aria-label="Cores"></div><small class="garage-note">Todos os modelos têm o mesmo desempenho.</small></div></div><div id="raceSetup" hidden><div class="paint-label scene-label">CENÁRIO <span id="sceneName"></span></div><div id="sceneChoices" role="group" aria-label="Escolha do cenário"></div><p id="raceCar"></p></div><div class="menu-actions"><button id="start" type="button">LARGAR</button><button id="backGarage" type="button" hidden>VOLTAR</button></div><p id="previewNotice" style="font-size:11px;margin:7px 0 0;color:#ffcf5a">Se LARGAR não responder, abra o jogo em um navegador: a prévia pode bloquear JavaScript.</p></div></div></div><div id="foot"><span class="desktop">↑ / W acelerar · ↓ / S frear · ← → dirigir · Espaço nitro · Esc pausa</span><span>Protótipo experimental · offline</span></div></main><script>
+#game[data-screen="finish-result"] #detailPanel{animation:finish-in .16s ease-out both}@keyframes finish-in{from{opacity:0;transform:translateX(-7px)}to{opacity:1;transform:translateX(0)}}@media(prefers-reduced-motion:reduce){#game[data-screen="finish-result"] #detailPanel{animation:none}}
+</style></head><body><main data-screen="welcome"><header><b>ARCADE <span style="color:#ffca54">RACING</span></b><small>PROTÓTIPO 01 · v0.9.1</small></header><div id="game" class="garage-open" data-screen="welcome"><canvas id="c" width="960" height="540" aria-label="Corrida arcade pseudo-3D"></canvas><audio id="raceMusic" preload="none" loop playsinline></audio><button id="pause" aria-label="Pausar">Ⅱ</button><button id="sound" type="button" aria-label="Desativar som" aria-pressed="true">SOM: ON</button><div id="touch"><div class="group"><button class="touchbtn" data-key="left" aria-label="Esquerda">◀</button><button class="touchbtn" data-key="right" aria-label="Direita">▶</button></div><div class="group"><button class="touchbtn action" data-key="nitro" id="nitro">NITRO</button><button class="touchbtn action" data-key="brake">FREIO</button><button class="touchbtn action" data-key="gas">ACEL.</button></div></div><div id="overlay"><section id="welcomeScreen" class="home-screen" aria-label="Abertura"><h1 class="game-logo">ARCADE <span>RACING</span></h1><button id="enterGame" type="button" class="menu-primary">ENTRAR</button></section><section id="mainScreen" class="home-screen" aria-label="Menu principal" hidden><div class="main-menu-buttons"><button id="raceMenu" type="button" class="menu-primary">CORRIDA</button><button id="garageMenu" type="button" class="menu-primary secondary-menu">GARAGEM</button></div></section><div id="detailPanel" class="panel" hidden><div class="tag">ARCADE RACING</div><h1 id="heading">SUA <span>GARAGEM</span></h1><p id="message">Escolha seu carro e cenário · 2 voltas</p><div id="garage"><div class="showroom"><canvas id="carPreview" width="480" height="210" aria-label="Prévia do veículo"></canvas><div class="model-select"><button id="prevCar" type="button" aria-label="Modelo anterior">‹</button><div><strong id="modelName"></strong><small id="modelDesc"></small></div><button id="nextCar" type="button" aria-label="Próximo modelo">›</button></div></div><div class="options"><div class="paint-label">PINTURA <span id="colorName"></span></div><div id="swatches" role="group" aria-label="Cores"></div><small class="garage-note">Todos os modelos têm o mesmo desempenho.</small></div></div><div id="raceSetup" hidden><div class="paint-label scene-label">CENÁRIO <span id="sceneName"></span></div><div id="sceneChoices" role="group" aria-label="Escolha do cenário"></div><p id="raceCar"></p></div><div class="menu-actions"><button id="start" type="button">LARGAR</button><button id="backGarage" type="button" hidden>VOLTAR</button></div><p id="previewNotice" style="font-size:11px;margin:7px 0 0;color:#ffcf5a">Se LARGAR não responder, abra o jogo em um navegador: a prévia pode bloquear JavaScript.</p></div></div></div><div id="foot"><span class="desktop">↑ / W acelerar · ↓ / S frear · ← → dirigir · Espaço nitro · Esc pausa</span><span>Protótipo experimental · offline</span></div></main><script>
 'use strict';
 const canvas=document.querySelector('#c');let ctx=canvas.getContext('2d',{alpha:false});const W=960,H=540, overlay=document.querySelector('#overlay'), heading=document.querySelector('#heading'), msg=document.querySelector('#message'), start=document.querySelector('#start');
-const segLen=200,roadW=1800,camH=950,depth=.88,drawDist=150, N=640,trackLen=N*segLen, maxSpeed=7200, laps=2, cameraBack=depth*camH*H/2/(H*.85-H*.47), contactHalfX=.17, contactHalfZ=125;const inputs={left:false,right:false,gas:false,brake:false,nitro:false};let segments=[],rivals=[],state='menu',pos=0,playerX=0,speed=0,nitro=100,time=0,countdown=0,rank=8,hit=0,steer=0,last=0,boost=false,best=null;let finishShot=null,finishElapsed=0;let audio=null,mixer=null,sound=true,audioFailed=false,lastCue=-1,lastBoost=false,lastHit=false,lastRaceState='menu',lastGear=0,shiftUntil=0;
+const segLen=200,roadW=1800,camH=950,depth=.88,drawDist=150, N=640,trackLen=N*segLen, maxSpeed=7200, laps=2, cameraBack=depth*camH*H/2/(H*.85-H*.47), contactHalfX=.17, contactHalfZ=125;const inputs={left:false,right:false,gas:false,brake:false,nitro:false};let segments=[],rivals=[],state='menu',pos=0,playerX=0,speed=0,nitro=100,time=0,countdown=0,rank=8,hit=0,steer=0,last=0,boost=false,best=null;const FINISH_DURATION=2.2;let finishShot=null,finishElapsed=0;let audio=null,mixer=null,sound=true,audioFailed=false,lastCue=-1,lastBoost=false,lastHit=false,lastRaceState='menu',lastGear=0,shiftUntil=0;
 try{sound=localStorage.getItem('arcade01-sound')!=='off'}catch(e){}
 try{best=Number(localStorage.getItem('arcade01-best'))||null}catch(e){}
 const models=[{name:'VORTEX GT',desc:'Cupê esportivo',roof:.57,rw:.23,shoulder:.43,style:'gt'},{name:'NIGHTRUNNER',desc:'Superesportivo',roof:.49,rw:.27,shoulder:.47,style:'super'},{name:'IRON FURY',desc:'Muscle car clássico',roof:.65,rw:.31,shoulder:.46,style:'muscle'},{name:'RALLY FOX',desc:'Compacto de rally',roof:.74,rw:.34,shoulder:.39,style:'rally'}];const paints=[{name:'Vermelho',hex:'#e54748'},{name:'Azul',hex:'#287adf'},{name:'Amarelo',hex:'#f4bf3e'},{name:'Verde',hex:'#33ad79'},{name:'Branco',hex:'#e5e8ef'},{name:'Preto',hex:'#30343d'},{name:'Roxo',hex:'#a36ce5'},{name:'Laranja',hex:'#f17e36'}];let selectedModel=0,selectedPaint=0;try{const a=JSON.parse(localStorage.getItem('arcade01-garage')||'null');if(a&&Number.isInteger(a.model)&&models[a.model])selectedModel=a.model;if(a&&Number.isInteger(a.paint)&&paints[a.paint])selectedPaint=a.paint}catch(e){}
@@ -175,43 +176,47 @@ function rivalSprite(x,y,w,color,model){
 }
 // A lightweight independent 3D projection for the finish camera; gameplay stays pseudo-3D.
 function drawFinish(){
- const shot=finishShot,m=models[shot.model],paint=paints[shot.paint].hex,t=scenes[shot.scene],done=screen==='finish-result',p=clamp(finishElapsed/4.2,0,1),e=p*p*(3-2*p),angle=.52+e*.70,ca=Math.cos(angle),sa=Math.sin(angle),elev=.27;
+ const shot=finishShot,m=models[shot.model],paint=paints[shot.paint].hex,t=scenes[shot.scene],done=screen==='finish-result',p=clamp(finishElapsed/FINISH_DURATION,0,1),e=1-Math.pow(1-p,2),angle=.52+e*.70,ca=Math.cos(angle),sa=Math.sin(angle),elev=.27;
  cachedSky();
  // Camera looks back toward the front quarter of the player's car. The road scrolls visually, not in race physics.
  const cx=done?W*.69:W*(.52+.17*e),cy=H*.72,scale=done?112:105+7*e;
  function project3(v){const [x,y,z]=v,near=x*sa+z*ca;return {x:cx+(x*ca-z*sa)*scale,y:cy+(near*elev-y)*scale,d:near+y*.12}}
- const face=(pts,fill)=>{const q=pts.map(project3);poly(fill,...q.flatMap(v=>[v.x,v.y]))};
+ function polygon(q,fill){ctx.fillStyle=fill;ctx.beginPath();ctx.moveTo(q[0].x,q[0].y);for(let k=1;k<q.length;k++)ctx.lineTo(q[k].x,q[k].y);ctx.closePath();ctx.fill()}
+ const face=(pts,fill)=>{const q=pts.map(project3);if(q.every(v=>v.x<0)||q.every(v=>v.x>W)||q.every(v=>v.y<0)||q.every(v=>v.y>H))return;polygon(q,fill)};
  ctx.fillStyle=t.ground[0];ctx.fillRect(0,270,W,H-270);
  const moving=(1-Math.pow(1-p,3))*6;
  face([[-3.8,0,-38],[3.8,0,-38],[3.8,0,38],[-3.8,0,38]],t.shoulder);
  face([[-3.4,0,-38],[3.4,0,-38],[3.4,0,38],[-3.4,0,38]],t.road[0]);
  for(const side of [-1,1]){
  face([[side*3.18,0,-38],[side*3.24,0,-38],[side*3.24,0,38],[side*3.18,0,38]],t.edge);
- for(let j=-12;j<13;j++){let z=j*3+moving;face([[side*1.12,0,z],[side*1.16,0,z],[side*1.16,0,z+1.3],[side*1.12,0,z+1.3]],t.lane)}
+ for(let j=-7;j<8;j++){let z=j*3+moving;face([[side*1.12,0,z],[side*1.16,0,z],[side*1.16,0,z+1.3],[side*1.12,0,z+1.3]],t.lane)}
  }
  // Checkerboard arrival marking passes behind the slowing car.
  for(let row=0;row<2;row++)for(let k=0;k<16;k++){const x=-3.2+k*.4,z=-1.4-moving+row*.38;face([[x,0,z],[x+.4,0,z],[x+.4,0,z+.38],[x,0,z+.38]],(row+k)%2?'#dce1df':'#1c2430')}
  ctx.save();ctx.translate(cx,cy);ctx.rotate(-Math.atan2(ca*elev,sa));ctx.scale(1,.38);const sh=ctx.createRadialGradient(0,0,8,0,0,scale*1.8);sh.addColorStop(0,'#050a13b0');sh.addColorStop(1,'#050a1300');ctx.fillStyle=sh;ctx.fillRect(-scale*1.8,-scale*1.8,scale*3.6,scale*3.6);ctx.restore();
  // Build painted body, glass cabin, wheels, front fascia and model-specific details.
- const faces=[],half=m.style==='rally'?.78:m.style==='super'?.91:.86,len=m.style==='rally'?1.40:m.style==='muscle'?1.85:1.72;
- function add(pts,fill){const q=pts.map(project3),d=q.reduce((a,v)=>a+v.d,0)/q.length;faces.push({q,d,fill})}
+ const half=m.style==='rally'?.78:m.style==='super'?.91:.86,len=m.style==='rally'?1.40:m.style==='muscle'?1.85:1.72,nose=len+.012;
+ // Cache the body and wheel geometry once per finish. Only rotating spokes and projection change each frame.
+ if(!shot.mesh){
+ const mesh=[];
+ function add(pts,fill){mesh.push({pts,fill})}
  function ring(x,y,z,cut){return [[-x+cut,y,z],[x-cut,y,z],[x,y,z-cut],[x,y,-z+cut],[x-cut,y,-z],[-x+cut,y,-z],[-x,y,-z+cut],[-x,y,z-cut]]}
  function shell(a,b,colors){for(let j=0;j<a.length;j++){const k=(j+1)%a.length;add([a[j],a[k],b[k],b[j]],colors[j%colors.length])}}
  const lower=ring(half*.96,.25,len,.22),mid=ring(half,.63,len,.21),top=ring(half*.94,m.style==='super'?.77:.85,len*.91,.20);
  shell(lower,mid,[shadeColor(paint,-.24),shadeColor(paint,-.18),shadeColor(paint,-.20),shadeColor(paint,-.31)]);shell(mid,top,[shadeColor(paint,.10),shadeColor(paint,.19),paint,shadeColor(paint,-.06)]);add(top,shadeColor(paint,.25));
  // Wheels: visible side faces with alloy hubs and rotating spokes.
  for(const side of [-1,1])for(const z of [-len*.61,len*.61]){
- const wheelR=m.style==='super'?.32:.35,xx=side*(half+.035),spin=moving*3;
- for(let k=0;k<16;k++){let a=k*Math.PI/8,b=(k+1)*Math.PI/8;const point=(x,u,r)=>[x,.34+Math.cos(u)*r,z+Math.sin(u)*r];add([point(xx,a,wheelR),point(xx,b,wheelR),point(side*(half-.18),b,wheelR),point(side*(half-.18),a,wheelR)],k%2?'#17202a':'#0a1119')}
- const disc=(r,col)=>{const q=[];for(let k=0;k<20;k++)q.push([xx+side*.008,.34+Math.cos(k*Math.PI/10)*r,z+Math.sin(k*Math.PI/10)*r]);add(q,col)};
+ const wheelR=m.style==='super'?.32:.35,xx=side*(half+.035);
+ for(let k=0;k<12;k++){let a=k*Math.PI/6,b=(k+1)*Math.PI/6;const point=(x,u,r)=>[x,.34+Math.cos(u)*r,z+Math.sin(u)*r];add([point(xx,a,wheelR),point(xx,b,wheelR),point(side*(half-.18),b,wheelR),point(side*(half-.18),a,wheelR)],k%2?'#17202a':'#0a1119')}
+ const disc=(r,col)=>{const q=[];for(let k=0;k<16;k++)q.push([xx+side*.008,.34+Math.cos(k*Math.PI/8)*r,z+Math.sin(k*Math.PI/8)*r]);add(q,col)};
  disc(wheelR*.93,'#0b1119');disc(wheelR*.65,'#74818c');disc(wheelR*.48,'#242e3a');
- for(let k=0;k<5;k++){let a=spin+k*Math.PI*2/5;add([[xx+side*.02,.34+Math.cos(a-.13)*wheelR*.21,z+Math.sin(a-.13)*wheelR*.21],[xx+side*.02,.34+Math.cos(a-.09)*wheelR*.61,z+Math.sin(a-.09)*wheelR*.61],[xx+side*.02,.34+Math.cos(a+.09)*wheelR*.61,z+Math.sin(a+.09)*wheelR*.61],[xx+side*.02,.34+Math.cos(a+.13)*wheelR*.21,z+Math.sin(a+.13)*wheelR*.21]],'#b2bdc3')}
+
  }
  const baseY=m.style==='super'?.78:.85,roofY=baseY+(m.style==='rally'?.60:m.style==='muscle'?.48:.39),cw=half*.72,roofW=cw*.82,frontZ=m.style==='rally'?.78:.48,rearZ=-len*.62;
  const cabinBase=[[-cw,baseY,frontZ],[cw,baseY,frontZ],[cw,baseY,rearZ],[-cw,baseY,rearZ]],roof=[[-roofW,roofY,frontZ-.38],[roofW,roofY,frontZ-.38],[roofW,roofY,rearZ+.20],[-roofW,roofY,rearZ+.20]];
  shell(cabinBase,roof,[t.night?'#253d53':'#6d99ab','#294459','#354c61','#4e7186']);add(roof,shadeColor(paint,.32));
  // Hood and front-end details, distinct from the rear sprite used in races.
- const nose=len+.012;add([[-half*.75,.37,nose],[half*.75,.37,nose],[half*.75,.50,nose],[-half*.75,.50,nose]],'#111a25');
+ add([[-half*.75,.37,nose],[half*.75,.37,nose],[half*.75,.50,nose],[-half*.75,.50,nose]],'#111a25');
  for(const side of [-1,1]){
  const a=side*half*.39,b=side*half*.84;
  add([[a,.54,nose+.009],[b,.54,nose+.009],[b,.65,nose+.009],[a,.65,nose+.009]],'#263949');
@@ -220,8 +225,17 @@ function drawFinish(){
  }
  if(m.style==='muscle'){for(const x of [-.17,.08])add([[x,baseY+.016,.48],[x+.085,baseY+.016,.48],[x+.085,baseY+.016,len*.85],[x,baseY+.016,len*.85]],'#eee6d4')}
  else{const wingY=m.style==='rally'?roofY+.04:baseY+.16;add([[-half*.9,wingY,-len*.88],[half*.9,wingY,-len*.88],[half*.9,wingY,-len*.70],[-half*.9,wingY,-len*.70]],'#28343f')}
- // Painter's algorithm: render far faces before near faces.
- faces.sort((a,b)=>a.d-b.d);for(const f of faces)poly(f.fill,...f.q.flatMap(v=>[v.x,v.y]));
+ shot.mesh=mesh;
+ }
+ const faces=[];
+ function add(pts,fill){const q=pts.map(project3);let d=0;for(const v of q)d+=v.d;faces.push({q,d:d/q.length,fill})}
+ for(const f of shot.mesh)add(f.pts,f.fill);
+ // The visible spokes keep rotating as the car decelerates.
+ for(const side of [-1,1])for(const z of [-len*.61,len*.61]){
+ const wheelR=m.style==='super'?.32:.35,xx=side*(half+.035),spin=moving*3;
+ for(let k=0;k<5;k++){let a=spin+k*Math.PI*2/5;add([[xx+side*.02,.34+Math.cos(a-.13)*wheelR*.21,z+Math.sin(a-.13)*wheelR*.21],[xx+side*.02,.34+Math.cos(a-.09)*wheelR*.61,z+Math.sin(a-.09)*wheelR*.61],[xx+side*.02,.34+Math.cos(a+.09)*wheelR*.61,z+Math.sin(a+.09)*wheelR*.61],[xx+side*.02,.34+Math.cos(a+.13)*wheelR*.21,z+Math.sin(a+.13)*wheelR*.21]],'#b2bdc3')}
+ }
+ faces.sort((a,b)=>a.d-b.d);for(const f of faces)polygon(f.q,f.fill);
  if(t.night){for(const side of [-1,1]){const q=project3([side*half*.63,.59,nose+.05]),g=ctx.createRadialGradient(q.x,q.y,1,q.x,q.y,scale*.29);g.addColorStop(0,'#e3f7ff70');g.addColorStop(1,'#b9dfff00');ctx.fillStyle=g;ctx.fillRect(q.x-scale*.29,q.y-scale*.29,scale*.58,scale*.58)}}
  const vignette=ctx.createRadialGradient(W*.55,H*.50,180,W*.55,H*.50,620);vignette.addColorStop(0,'#00000000');vignette.addColorStop(1,'#0207119c');ctx.fillStyle=vignette;ctx.fillRect(0,0,W,H);
  if(!done){ctx.fillStyle='#050a13';ctx.fillRect(0,0,W,43);ctx.fillRect(0,H-43,W,43);ctx.textAlign='center';ctx.textBaseline='top';ctx.font='900 39px system-ui';ctx.fillStyle='#ffcf5a';ctx.fillText(shot.rank===1?'VITÓRIA!':'CHEGADA!',W/2,61);ctx.font='800 15px system-ui';ctx.fillStyle='#e8edf6';ctx.fillText(shot.rank+'º LUGAR  ·  '+fmt(shot.time),W/2,111);ctx.font='700 12px system-ui';ctx.fillText('ARCADE RACING  /  '+t.name.toUpperCase(),W/2,H-27);ctx.textAlign='left'}
@@ -375,10 +389,10 @@ function adjustQuality(elapsed){
 function frame(ts){
  const elapsed=last?Math.max(0,(ts-last)/1000):0;last=ts;
  if(document.hidden){requestAnimationFrame(frame);return}
- const running=state==='race';
+ const running=state==='race',wasFinish=screen==='finishcam';
  // Limit catch-up after interruptions, but integrate ordinary slow frames in small steps.
  let remaining=Math.min(elapsed,.15);while(running&&remaining>0){const dt=Math.min(remaining,1/60);update(dt);remaining-=dt}
- if(screen==='finishcam'){finishElapsed+=Math.min(elapsed,.15);if(finishElapsed>=4.2)finishResults()}
+ if(wasFinish&&screen==='finishcam'){finishElapsed=Math.min(FINISH_DURATION,finishElapsed+elapsed);if(finishElapsed>=FINISH_DURATION)finishResults()}
  if(running)adjustQuality(elapsed);else{perfElapsed=0;perfFrames=0;slowWindows=0;fastWindows=0}
  const key=screen+'|'+state+'|'+selectedScene+'|'+selectedModel+'|'+selectedPaint+'|'+canvas.width+'|'+canvas.height;
  if(running||screen==='finishcam'||renderDirty||lastRenderKey!==key){draw();lastRenderKey=key;renderDirty=false}

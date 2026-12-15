@@ -207,10 +207,10 @@ function openGarage(){pauseMusic(true);clearInput();state='menu';reset();lastRac
 backGarage.addEventListener('click',openMain);refreshGarage();
 // Official soundtrack: selected Suno masters, hosted as static MP3 assets.
 const soundtrack={
- coast:{title:'Sunset Overdrive',file:'audio/sunset-overdrive.mp3'},
- night:{title:'Midnight Velocity',file:'audio/midnight-velocity.mp3'},
- city:{title:'Neon Rush',file:'audio/neon-rush.mp3'},
- mountain:{title:'Alpine Thunder',file:'audio/alpine-thunder.mp3'}
+ coast:{title:'Sunset Overdrive',file:'audio/01%20%E2%80%94%20Sunset%20Overdrive%20%7C%20Arcade%20Racing%20OST.mp3'},
+ night:{title:'Midnight Velocity',file:'audio/02%20%E2%80%94%20Midnight%20Velocity%20%7C%20Arcade%20Racing%20OST.mp3'},
+ city:{title:'Neon Rush',file:'audio/03%20%E2%80%94%20Neon%20Rush%20%7C%20Arcade%20Racing%20OST.mp3'},
+ mountain:{title:'Alpine Thunder',file:'audio/04%20%E2%80%94%20Alpine%20Thunder%20%7C%20Arcade%20Racing%20OST.mp3'}
 };
 const raceMusic=document.querySelector('#raceMusic');raceMusic.loop=true;raceMusic.volume=.40;
 let musicFile='',musicStatus='idle',musicToken=0;

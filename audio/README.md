@@ -1,12 +1,12 @@
 # Arcade Racing — Original Soundtrack Vol. 1
 
-Arquivos MP3 aprovados para reprodução local pelo jogo. Coloque os quatro arquivos nesta pasta, com os nomes exatos abaixo (minúsculas, sem espaços):
+Quatro arquivos aprovados e enviados ao repositório. O jogo usa os nomes originais do Suno, com os caminhos codificados para URLs.
 
-| Arquivo | Faixa | Versão | Cenário |
-|---|---|---|---|
-| `sunset-overdrive.mp3` | Sunset Overdrive | A | Costa |
-| `midnight-velocity.mp3` | Midnight Velocity | B | Meia-noite |
-| `neon-rush.mp3` | Neon Rush | B | Cidade Neon |
-| `alpine-thunder.mp3` | Alpine Thunder | B | Serra Alpina |
+| Arquivo | Versão | Cenário |
+|---|---|---|
+| `01 — Sunset Overdrive \| Arcade Racing OST.mp3` | A | Costa |
+| `02 — Midnight Velocity \| Arcade Racing OST.mp3` | B | Meia-noite |
+| `03 — Neon Rush \| Arcade Racing OST.mp3` | B | Cidade Neon |
+| `04 — Alpine Thunder \| Arcade Racing OST.mp3` | B | Serra Alpina |
 
-O código v0.8.0 usa esses caminhos relativos. Sem os MP3, a trilha não pode ser reproduzida. Não armazene URLs assinadas ou credenciais neste repositório.
+Não é necessário renomear os arquivos. Reprodução local pelo GitHub Pages, sem URLs temporárias do Suno.
